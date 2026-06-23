@@ -16,7 +16,7 @@ public class EmployeeDatabase {
 			Connection conn=DriverManager.getConnection(url,user,pwd);
 			
 			while(true) {
-				System.out.println("Employee Management System");
+				System.out.println("====Employee Management System====");
 				System.out.println("1. Add Employee");
 				System.out.println("2. View Employees");
 				System.out.println("3. Update Employee");
